@@ -7,7 +7,7 @@
   "license": "PolyForm-Noncommercial-1.0.0",
   "devDependencies": {
     "@electron/fuses": "1.8.0",
-    "electron": "^45.2.1",
+    "electron": "^45.7.0",
     "electron-builder": "^26.18.0"
   },
   "scripts": {
@@ -15,6 +15,6 @@
     "dist": "electron-builder --mac --config electron-builder.config.cjs --publish never"
   },
   "dependencies": {
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.6.0"
   }
 }
